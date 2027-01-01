@@ -1,0 +1,150 @@
+:root {
+  --mor-koyu: #4a148c;
+  --mor-ana: #7b1fa2;
+  --mor-acik: #f3f0ff;
+  --mor-border: #d8c8ff;
+}
+
+body {
+  background-color: var(--mor-acik);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2d2540;
+}
+
+.app-header {
+  background: linear-gradient(135deg, var(--mor-koyu), var(--mor-ana));
+  color: #fff;
+  box-shadow: 0 4px 18px rgba(74, 20, 140, 0.22);
+}
+
+.btn-mor {
+  background-color: var(--mor-ana);
+  border-color: var(--mor-ana);
+  color: #fff;
+}
+
+.btn-mor:hover,
+.btn-mor:focus {
+  background-color: var(--mor-koyu);
+  border-color: var(--mor-koyu);
+  color: #fff;
+}
+
+.btn-outline-mor {
+  color: var(--mor-ana);
+  border-color: var(--mor-ana);
+}
+
+.btn-outline-mor:hover {
+  background-color: var(--mor-ana);
+  color: #fff;
+}
+
+.stat-card {
+  border: 1px solid var(--mor-border);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(74, 20, 140, 0.06);
+  transition: transform 0.15s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+}
+
+.saha-card {
+  border: 1px solid var(--mor-border);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(74, 20, 140, 0.07);
+  overflow: hidden;
+}
+
+.saha-card.durum-dolu {
+  border-top: 4px solid #dc3545;
+}
+
+.saha-card.durum-bos {
+  border-top: 4px solid #28a745;
+}
+
+.badge-bos {
+  background-color: #28a745;
+  color: #fff;
+}
+
+.badge-dolu {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f3f0ff 0%, #e5dbff 100%);
+  padding: 24px 12px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  border: 1px solid var(--mor-border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(74, 20, 140, 0.15);
+  background: #fff;
+}
+
+.btn-wp {
+  background-color: #25d366;
+  border-color: #25d366;
+  color: #fff;
+}
+
+.btn-wp:hover,
+.btn-wp:focus {
+  background-color: #1da851;
+  border-color: #1da851;
+  color: #fff;
+}
+
+.btn-outline-wp {
+  color: #128c45;
+  border-color: #25d366;
+}
+
+.btn-outline-wp:hover,
+.btn-outline-wp:focus {
+  background-color: #25d366;
+  border-color: #25d366;
+  color: #fff;
+}
+
+.wp-float-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: none;
+  background-color: #25d366;
+  color: #fff;
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 22px rgba(37, 211, 102, 0.4);
+  z-index: 1040;
+  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.wp-float-btn:hover,
+.wp-float-btn:focus {
+  background-color: #1da851;
+  color: #fff;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 10px 26px rgba(29, 168, 81, 0.48);
+}
